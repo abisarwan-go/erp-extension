@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wise time</title>
+  </head>
+  <body>
+    <div
+      style="
+        padding: 16px;
+        max-width: 320px;
+        font-family: system-ui, sans-serif;
+        font-size: 14px;
+        color: #111827;
+      "
+    >
+      <h2 style="margin: 0 0 8px 0; font-size: 17px">Wise Time</h2>
+      <p style="margin: 0 0 14px 0; color: #4b5563; line-height: 1.45">
+        Authenticate to enable protected API calls and real-time task sync.
+      </p>
+
+      <section id="auth-login-view">
+        <label style="display: block; margin-bottom: 8px; font-size: 12px">
+          Username
+          <input
+            id="auth-username"
+            type="text"
+            autocomplete="username"
+            style="
+              width: 100%;
+              margin-top: 4px;
+              box-sizing: border-box;
+              padding: 8px;
+            "
+          />
+        </label>
+        <label style="display: block; margin-bottom: 8px; font-size: 12px">
+          Password
+          <input
+            id="auth-password"
+            type="password"
+            autocomplete="current-password"
+            style="
+              width: 100%;
+              margin-top: 4px;
+              box-sizing: border-box;
+              padding: 8px;
+            "
+          />
+        </label>
+        <button id="auth-login-btn" style="width: 100%; padding: 8px">
+          Login
+        </button>
+      </section>
+
+      <section id="auth-user-view" style="display: none; margin-bottom: 10px">
+        <p style="margin: 0 0 10px 0; color: #065f46; font-size: 12px">
+          Authenticated as <strong id="auth-username-display"></strong>
+        </p>
+        <button id="auth-logout-btn" style="width: 100%; padding: 8px">
+          Logout
+        </button>
+      </section>
+
+      <hr style="margin: 14px 0; border: 0; border-top: 1px solid #e5e7eb" />
+      <p style="margin: 0; font-size: 12px; color: #6b7280; line-height: 1.4">
+        Timer overlay runs on <strong>all http(s) pages</strong> after install
+        (broad permission).
+      </p>
+      <button id="open-mini-window-btn" style="width: 100%; padding: 8px; margin-top: 8px">
+        Open Compact Timer
+      </button>
+      <p style="margin: 8px 0 0 0; font-size: 11px; color: #6b7280; line-height: 1.4">
+        Recommended: compact floating timer (small window).
+      </p>
+      <p
+        id="auth-status"
+        style="
+          margin: 10px 0 0 0;
+          font-size: 12px;
+          color: #6b7280;
+          line-height: 1.4;
+        "
+      ></p>
+    </div>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

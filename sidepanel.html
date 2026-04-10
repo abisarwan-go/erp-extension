@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wise Time Panel</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 14px;
+        font-family: system-ui, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      .card {
+        background: #111827;
+        border: 1px solid #1f2937;
+        border-radius: 10px;
+        padding: 12px;
+        margin-bottom: 10px;
+      }
+      .muted {
+        color: #94a3b8;
+        font-size: 12px;
+      }
+      .value {
+        font-weight: 700;
+        font-size: 22px;
+      }
+      .danger {
+        color: #ef4444;
+      }
+      .warning {
+        color: #f59e0b;
+      }
+      .ok {
+        color: #22c55e;
+      }
+      body.compact {
+        padding: 8px;
+      }
+      body.compact .card {
+        padding: 8px;
+        margin-bottom: 6px;
+      }
+      body.compact .value {
+        font-size: 17px;
+      }
+      body.compact .muted {
+        font-size: 11px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div id="event-name">No active event</div>
+      <div id="event-timer" class="value">00:00:00</div>
+      <div id="event-meta" class="muted">Waiting for active event...</div>
+    </div>
+    <div class="card">
+      <div>Next prayer</div>
+      <div id="prayer-line" class="value">-</div>
+      <div id="prayer-meta" class="muted">No prayer data</div>
+    </div>
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>

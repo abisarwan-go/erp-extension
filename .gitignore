@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Bun (cache local éventuel dans le dépôt)
+.bun/
+
+# Sorties de `bun run build` (à la racine, à côté de manifest.json)
+/background.js
+/popup.js
+/content.js
+/sidepanel.js
+*.js.map
+
+# Dossiers de build classiques
+dist/
+build/
+
+# Schéma OpenAPI temporaire (scripts/generate-api.ts) si crash avant nettoyage
+openapi-temp.json
+
+# Variables d’environnement
+.env
+.env.*
+!.env.example
+
+# Journaux
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# TypeScript
+*.tsbuildinfo
+
+# Extension navigateur (clés et paquets — ne jamais commiter .pem)
+*.crx
+*.pem
+*.zip
